@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Partner App</title>
+    <link rel="shortcut icon" href="./fevicon/icons8-trophy-48.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+    <script src="App.js" defer></script>
+</head>
+<body>
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="parent">
+        <section class="main-container">
+            <div id="parent-icon-div"> <div id="awrd-icon" style="display: flex; justify-content: flex-start; align-items: center; padding: 20px; margin-bottom: 20px; width: 100px; height: 100px; ">
+                <img src="./fevicon/award.png" style="width: inherit; height:inherit;" alt="trphy-image">
+            </div></div>
+           
+            <div class="title">
+                <div class="math-title">
+                    <h1>Math Parter</h1>
+                </div>
+                <div class="saved-title">
+                    <button id="save-data-btn">SAVED SOLUTION</button>  
+                </div>
+            </div>
+            <div class="problemandcategory">
+                <div class="for-form">
+                    <label for="problem-statment">Problem</label>
+                    <div class="input-div">
+                        <input type="text" id="problem-statment" name="problem-statment" required placeholder="Type Here..."> 
+                    </div>
+                </div>
+                <div class="select-options">
+                    <select name="maths-option" id="maths-option">
+                        <option value="simplify">Simplify</option>
+                        <option value="factor">Factor</option>
+                        <option value="derive">Derive</option>
+                        <option value="integrate">Integrate</option>
+                        <option value="find 0's">Find 0's</option>
+                        <option value="find Tangent">Find Tangent</option>
+                        <option value="area Under Curve">Area Under Curve</option>
+                        <option value="cosine">Cosine</option>
+                        <option value="sine">Sine</option>
+                        <option value="tangent">Tangent</option>
+                        <option value="inverse Cosine">Inverse Cosine</option>
+                        <option value="inverse Sine">Inverse Sine</option>
+                        <option value="inverse Tangent">Inverse Tangent</option>
+                        <option value="absolute Value">Absolute Value</option>
+                        <option value="logarithm">Logarithm</option>
+                    </select>
+                </div>
+                <div class="search-btn">
+                    <button id="btn">
+                        <span class="spinner-border spinner-border-sm visually-hidden" style="width: 25px; height: 25px;" role="status" aria-hidden="true" id="spinner-adding"></span>
+                        Search
+                    </button>
+                </div>
+            </div>
+            <div class="display-section" id="display-section">
+               
+            </div>
+        </section> 
+    </div>
+   
+   
+   
+   
+   
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
